@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ConfeccionesCondor.Application/1.0.0": {
+        "dependencies": {
+          "ConfeccionesCondor.Domain": "1.0.0"
+        },
+        "runtime": {
+          "ConfeccionesCondor.Application.dll": {}
+        }
+      },
+      "ConfeccionesCondor.Domain/1.0.0": {
+        "runtime": {
+          "ConfeccionesCondor.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ConfeccionesCondor.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ConfeccionesCondor.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

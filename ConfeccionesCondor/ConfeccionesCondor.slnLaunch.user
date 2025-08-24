@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ConfeccionesCondor.Api\\confeccionescondor.api.client\\confeccionescondor.api.client.esproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

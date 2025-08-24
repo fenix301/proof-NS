@@ -1,0 +1,15 @@
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\bin\Debug\net8.0\ConfeccionesCondor.Application.deps.json
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\bin\Debug\net8.0\ConfeccionesCondor.Application.dll
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\bin\Debug\net8.0\ConfeccionesCondor.Application.pdb
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\bin\Debug\net8.0\ConfeccionesCondor.Domain.dll
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\bin\Debug\net8.0\ConfeccionesCondor.Domain.pdb
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\obj\Debug\net8.0\ConfeccionesCondor.Application.csproj.AssemblyReference.cache
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\obj\Debug\net8.0\ConfeccionesCondor.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\obj\Debug\net8.0\ConfeccionesCondor.Application.AssemblyInfoInputs.cache
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\obj\Debug\net8.0\ConfeccionesCondor.Application.AssemblyInfo.cs
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\obj\Debug\net8.0\ConfeccionesCondor.Application.csproj.CoreCompileInputs.cache
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\obj\Debug\net8.0\Confecci.938FB079.Up2Date
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\obj\Debug\net8.0\ConfeccionesCondor.Application.dll
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\obj\Debug\net8.0\refint\ConfeccionesCondor.Application.dll
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\obj\Debug\net8.0\ConfeccionesCondor.Application.pdb
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Application\obj\Debug\net8.0\ref\ConfeccionesCondor.Application.dll

@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:62403",
+"RedirectUrl": "",
+"LaunchCommand": "npm start",
+"WorkingDirectory": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\..\\confeccionescondor.api.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}

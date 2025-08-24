@@ -1,0 +1,345 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96F2C522-DDD3-499F-BE5B-53E796245B74}|ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.api\\confeccionescondor.api.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96F2C522-DDD3-499F-BE5B-53E796245B74}|ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj|solutionrelative:confeccionescondor.api\\confeccionescondor.api.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96F2C522-DDD3-499F-BE5B-53E796245B74}|ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.api\\confeccionescondor.api.server\\confeccionescondor.api.server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{96F2C522-DDD3-499F-BE5B-53E796245B74}|ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj|solutionrelative:confeccionescondor.api\\confeccionescondor.api.server\\confeccionescondor.api.server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86202129-B814-4AF4-9127-28F16F3D752E}|ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.infrastructure\\migrations\\20250824180152_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86202129-B814-4AF4-9127-28F16F3D752E}|ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj|solutionrelative:confeccionescondor.infrastructure\\migrations\\20250824180152_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96F2C522-DDD3-499F-BE5B-53E796245B74}|ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.api\\confeccionescondor.api.server\\controllers\\lookupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96F2C522-DDD3-499F-BE5B-53E796245B74}|ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj|solutionrelative:confeccionescondor.api\\confeccionescondor.api.server\\controllers\\lookupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96F2C522-DDD3-499F-BE5B-53E796245B74}|ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.api\\confeccionescondor.api.server\\controllers\\empleadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96F2C522-DDD3-499F-BE5B-53E796245B74}|ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj|solutionrelative:confeccionescondor.api\\confeccionescondor.api.server\\controllers\\empleadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C22419F3-E338-4B54-AEA0-8C2195A07F20}|ConfeccionesCondor.Application\\ConfeccionesCondor.Application.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.application\\interfaces\\iempleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C22419F3-E338-4B54-AEA0-8C2195A07F20}|ConfeccionesCondor.Application\\ConfeccionesCondor.Application.csproj|solutionrelative:confeccionescondor.application\\interfaces\\iempleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96F2C522-DDD3-499F-BE5B-53E796245B74}|ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.api\\confeccionescondor.api.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96F2C522-DDD3-499F-BE5B-53E796245B74}|ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj|solutionrelative:confeccionescondor.api\\confeccionescondor.api.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86202129-B814-4AF4-9127-28F16F3D752E}|ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.infrastructure\\services\\empleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86202129-B814-4AF4-9127-28F16F3D752E}|ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj|solutionrelative:confeccionescondor.infrastructure\\services\\empleadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86202129-B814-4AF4-9127-28F16F3D752E}|ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.infrastructure\\services\\lookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86202129-B814-4AF4-9127-28F16F3D752E}|ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj|solutionrelative:confeccionescondor.infrastructure\\services\\lookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86202129-B814-4AF4-9127-28F16F3D752E}|ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.infrastructure\\confeccionescondor.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{86202129-B814-4AF4-9127-28F16F3D752E}|ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj|solutionrelative:confeccionescondor.infrastructure\\confeccionescondor.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86202129-B814-4AF4-9127-28F16F3D752E}|ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86202129-B814-4AF4-9127-28F16F3D752E}|ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj|solutionrelative:confeccionescondor.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A77DE2-9751-412C-865D-0D0595957D5E}|ConfeccionesCondor.Domain\\ConfeccionesCondor.Domain.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.domain\\entities\\tipodocumento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8A77DE2-9751-412C-865D-0D0595957D5E}|ConfeccionesCondor.Domain\\ConfeccionesCondor.Domain.csproj|solutionrelative:confeccionescondor.domain\\entities\\tipodocumento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A77DE2-9751-412C-865D-0D0595957D5E}|ConfeccionesCondor.Domain\\ConfeccionesCondor.Domain.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.domain\\entities\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8A77DE2-9751-412C-865D-0D0595957D5E}|ConfeccionesCondor.Domain\\ConfeccionesCondor.Domain.csproj|solutionrelative:confeccionescondor.domain\\entities\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A77DE2-9751-412C-865D-0D0595957D5E}|ConfeccionesCondor.Domain\\ConfeccionesCondor.Domain.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.domain\\entities\\area.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8A77DE2-9751-412C-865D-0D0595957D5E}|ConfeccionesCondor.Domain\\ConfeccionesCondor.Domain.csproj|solutionrelative:confeccionescondor.domain\\entities\\area.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A77DE2-9751-412C-865D-0D0595957D5E}|ConfeccionesCondor.Domain\\ConfeccionesCondor.Domain.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.domain\\confeccionescondor.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D8A77DE2-9751-412C-865D-0D0595957D5E}|ConfeccionesCondor.Domain\\ConfeccionesCondor.Domain.csproj|solutionrelative:confeccionescondor.domain\\confeccionescondor.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C22419F3-E338-4B54-AEA0-8C2195A07F20}|ConfeccionesCondor.Application\\ConfeccionesCondor.Application.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.application\\interfaces\\ilookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C22419F3-E338-4B54-AEA0-8C2195A07F20}|ConfeccionesCondor.Application\\ConfeccionesCondor.Application.csproj|solutionrelative:confeccionescondor.application\\interfaces\\ilookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C22419F3-E338-4B54-AEA0-8C2195A07F20}|ConfeccionesCondor.Application\\ConfeccionesCondor.Application.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.application\\confeccionescondor.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C22419F3-E338-4B54-AEA0-8C2195A07F20}|ConfeccionesCondor.Application\\ConfeccionesCondor.Application.csproj|solutionrelative:confeccionescondor.application\\confeccionescondor.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A77DE2-9751-412C-865D-0D0595957D5E}|ConfeccionesCondor.Domain\\ConfeccionesCondor.Domain.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8A77DE2-9751-412C-865D-0D0595957D5E}|ConfeccionesCondor.Domain\\ConfeccionesCondor.Domain.csproj|solutionrelative:confeccionescondor.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C22419F3-E338-4B54-AEA0-8C2195A07F20}|ConfeccionesCondor.Application\\ConfeccionesCondor.Application.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C22419F3-E338-4B54-AEA0-8C2195A07F20}|ConfeccionesCondor.Application\\ConfeccionesCondor.Application.csproj|solutionrelative:confeccionescondor.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86202129-B814-4AF4-9127-28F16F3D752E}|ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj|c:\\users\\evc87\\source\\repos\\confeccionescondor\\confeccionescondor.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86202129-B814-4AF4-9127-28F16F3D752E}|ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj|solutionrelative:confeccionescondor.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LookupsController.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\Controllers\\LookupsController.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\Controllers\\LookupsController.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\Controllers\\LookupsController.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\Controllers\\LookupsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T17:42:26.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmpleadosController.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\Controllers\\EmpleadosController.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\Controllers\\EmpleadosController.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\Controllers\\EmpleadosController.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\Controllers\\EmpleadosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T17:39:01.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\Program.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\Program.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\Program.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T17:20:47.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\appsettings.json",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\appsettings.json",
+              "RelativeToolTip": "ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\appsettings.json",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-24T17:13:12.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LookupService.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Infrastructure\\Services\\LookupService.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Infrastructure\\Services\\LookupService.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Infrastructure\\Services\\LookupService.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Infrastructure\\Services\\LookupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T16:53:17.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmpleadoService.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Infrastructure\\Services\\EmpleadoService.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Infrastructure\\Services\\EmpleadoService.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Infrastructure\\Services\\EmpleadoService.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Infrastructure\\Services\\EmpleadoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T16:48:07.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T15:53:49.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEmpleadoService.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Application\\Interfaces\\IEmpleadoService.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Application\\Interfaces\\IEmpleadoService.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Application\\Interfaces\\IEmpleadoService.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Application\\Interfaces\\IEmpleadoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T03:52:14.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Domain\\Entities\\Empleado.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Domain\\Entities\\Empleado.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Domain\\Entities\\Empleado.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Domain\\Entities\\Empleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T03:35:18.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Area.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Domain\\Entities\\Area.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Domain\\Entities\\Area.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Domain\\Entities\\Area.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Domain\\Entities\\Area.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T03:28:53.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConfeccionesCondor.Api.Server.csproj",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj",
+              "RelativeToolTip": "ConfeccionesCondor.Api\\ConfeccionesCondor.Api.Server\\ConfeccionesCondor.Api.Server.csproj",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-24T03:00:26.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20250824180152_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Infrastructure\\Migrations\\20250824180152_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Infrastructure\\Migrations\\20250824180152_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Infrastructure\\Migrations\\20250824180152_InitialCreate.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Infrastructure\\Migrations\\20250824180152_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T18:01:53.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ILookupService.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Application\\Interfaces\\ILookupService.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Application\\Interfaces\\ILookupService.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Application\\Interfaces\\ILookupService.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Application\\Interfaces\\ILookupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T04:13:27.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TipoDocumento.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Domain\\Entities\\TipoDocumento.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Domain\\Entities\\TipoDocumento.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Domain\\Entities\\TipoDocumento.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Domain\\Entities\\TipoDocumento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T03:05:31.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ConfeccionesCondor.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Domain\\ConfeccionesCondor.Domain.csproj",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Domain\\ConfeccionesCondor.Domain.csproj",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Domain\\ConfeccionesCondor.Domain.csproj",
+              "RelativeToolTip": "ConfeccionesCondor.Domain\\ConfeccionesCondor.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-24T03:04:00.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ConfeccionesCondor.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj",
+              "RelativeToolTip": "ConfeccionesCondor.Infrastructure\\ConfeccionesCondor.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-24T02:57:49.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ConfeccionesCondor.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Application\\ConfeccionesCondor.Application.csproj",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Application\\ConfeccionesCondor.Application.csproj",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Application\\ConfeccionesCondor.Application.csproj",
+              "RelativeToolTip": "ConfeccionesCondor.Application\\ConfeccionesCondor.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-24T02:56:52.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T02:35:14.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Application\\Class1.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T02:34:45.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "ConfeccionesCondor.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\evc87\\source\\repos\\ConfeccionesCondor\\ConfeccionesCondor.Domain\\Class1.cs",
+              "RelativeToolTip": "ConfeccionesCondor.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T02:34:14.722Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

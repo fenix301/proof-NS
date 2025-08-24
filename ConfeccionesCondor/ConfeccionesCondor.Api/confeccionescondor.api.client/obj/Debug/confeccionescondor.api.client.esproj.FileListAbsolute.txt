@@ -1,0 +1,1 @@
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Api\confeccionescondor.api.client\obj\Debug\confeccionescondor.api.client.esproj.CoreCompileInputs.cache

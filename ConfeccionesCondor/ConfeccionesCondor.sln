@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConfeccionesCondor.Domain", "ConfeccionesCondor.Domain\ConfeccionesCondor.Domain.csproj", "{D8A77DE2-9751-412C-865D-0D0595957D5E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConfeccionesCondor.Application", "ConfeccionesCondor.Application\ConfeccionesCondor.Application.csproj", "{C22419F3-E338-4B54-AEA0-8C2195A07F20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConfeccionesCondor.Infrastructure", "ConfeccionesCondor.Infrastructure\ConfeccionesCondor.Infrastructure.csproj", "{86202129-B814-4AF4-9127-28F16F3D752E}"
+EndProject
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "confeccionescondor.api.client", "ConfeccionesCondor.Api\confeccionescondor.api.client\confeccionescondor.api.client.esproj", "{A02F03BB-49E9-3764-4C3A-C48174222524}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConfeccionesCondor.Api.Server", "ConfeccionesCondor.Api\ConfeccionesCondor.Api.Server\ConfeccionesCondor.Api.Server.csproj", "{96F2C522-DDD3-499F-BE5B-53E796245B74}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D8A77DE2-9751-412C-865D-0D0595957D5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8A77DE2-9751-412C-865D-0D0595957D5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8A77DE2-9751-412C-865D-0D0595957D5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8A77DE2-9751-412C-865D-0D0595957D5E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C22419F3-E338-4B54-AEA0-8C2195A07F20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C22419F3-E338-4B54-AEA0-8C2195A07F20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C22419F3-E338-4B54-AEA0-8C2195A07F20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C22419F3-E338-4B54-AEA0-8C2195A07F20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{86202129-B814-4AF4-9127-28F16F3D752E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86202129-B814-4AF4-9127-28F16F3D752E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86202129-B814-4AF4-9127-28F16F3D752E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86202129-B814-4AF4-9127-28F16F3D752E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A02F03BB-49E9-3764-4C3A-C48174222524}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A02F03BB-49E9-3764-4C3A-C48174222524}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A02F03BB-49E9-3764-4C3A-C48174222524}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{A02F03BB-49E9-3764-4C3A-C48174222524}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A02F03BB-49E9-3764-4C3A-C48174222524}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A02F03BB-49E9-3764-4C3A-C48174222524}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{96F2C522-DDD3-499F-BE5B-53E796245B74}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96F2C522-DDD3-499F-BE5B-53E796245B74}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96F2C522-DDD3-499F-BE5B-53E796245B74}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96F2C522-DDD3-499F-BE5B-53E796245B74}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1D52D9BD-FDB7-46C8-87B1-AF02247C29A2}
+	EndGlobalSection
+EndGlobal

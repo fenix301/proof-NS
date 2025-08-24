@@ -1,0 +1,11 @@
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Domain\bin\Debug\net8.0\ConfeccionesCondor.Domain.deps.json
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Domain\bin\Debug\net8.0\ConfeccionesCondor.Domain.dll
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Domain\bin\Debug\net8.0\ConfeccionesCondor.Domain.pdb
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Domain\obj\Debug\net8.0\ConfeccionesCondor.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Domain\obj\Debug\net8.0\ConfeccionesCondor.Domain.AssemblyInfoInputs.cache
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Domain\obj\Debug\net8.0\ConfeccionesCondor.Domain.AssemblyInfo.cs
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Domain\obj\Debug\net8.0\ConfeccionesCondor.Domain.csproj.CoreCompileInputs.cache
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Domain\obj\Debug\net8.0\ConfeccionesCondor.Domain.dll
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Domain\obj\Debug\net8.0\refint\ConfeccionesCondor.Domain.dll
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Domain\obj\Debug\net8.0\ConfeccionesCondor.Domain.pdb
+C:\Users\evc87\source\repos\ConfeccionesCondor\ConfeccionesCondor.Domain\obj\Debug\net8.0\ref\ConfeccionesCondor.Domain.dll

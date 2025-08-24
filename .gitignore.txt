@@ -1,0 +1,13 @@
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.sln.docstates
+*.vshost.*
+.vs/
+.history
+.vsconfig
+.gitattributes
+/Properties/launchSettings.json
+packages/
+node_modules/
